@@ -18,7 +18,7 @@ I help **telecommunications**, **martech**, and **B2B/B2C marketplace** teams tu
 ---
 
 ## Browse All Writing Samples
-See the full documentation index and sanitized Markdown samples in my [technical-writing-portfolio](https://github.com/<user>/technical-writing-portfolio) repository.
+See the full documentation index and sanitized Markdown samples in my [technical-writing-portfolio](https://github.com/LeahKimP/Portfolio/tree/main) repository.
 
 ## Core Tools & Stack
 `Markdown / MDX` · `Git & GitHub` · `OpenAPI / Swagger` · `cURL / jq` · `Splunk` · `PostgreSQL` · `Jira & Confluence` · `Zendesk Guide`
